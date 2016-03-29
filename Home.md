@@ -1,7 +1,7 @@
 # HyperVLab
 This project provides a PowerShell module for quickly & easily creating lab environments using Hyper-V.
 
-To read more about the solution, read the [[introduction page|Introduction]].
+To read more about the solution, read the [[introduction page|Introduction]]. To learn how to get started, check the [[getting started page|Getting Started]].
 
 ## Background
 I used to create my lab environments by hand, and they usually worked. But sometimes they didn't and it would take me some time to correct or simply recreate. So, some time ago, I started using PowerShell scripts for creating my lab environments. This isn't only more consistent, it is also faster.
