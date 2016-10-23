@@ -14,7 +14,9 @@ HyperVLab uses base-images to quickly create virtual machines. A base-image is a
 The easiest way to create a sysprepped base-image, is to get one from an installation medium. Each iso for Windows Server contains multiple sysprepped images.
 
 #### 1. Download a Windows Server iso
-Windows Server 2016 or 2012 R2 will both work. You can download an official version if you have an MSDN subscription, otherwise download an evaluation version here: https://www.microsoft.com/en-gb/evalcenter/evaluate-windows-server-2016/.
+Currently, HyperVLab works only with Windows Server 2016. You can download an official version if you have an MSDN subscription, otherwise download an evaluation version here: https://www.microsoft.com/en-gb/evalcenter/evaluate-windows-server-2016/.
+
+I am working on support for Windows Server 2012 R2.
 
 #### 2. Determine which images are available
 *   Mount the downloaded iso. The following example assumes you downloaded the Windows Server 2016 Evaluation Edition to 'D:\HyperVLab\Media'. The iso filename may be different, as newer releases are provided by Microsoft.
