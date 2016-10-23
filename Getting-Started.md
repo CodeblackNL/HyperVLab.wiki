@@ -74,9 +74,9 @@ Windows Server 2016 or 2012 R2 will both work. You can download an official vers
         Convert-Wim2VHD -Path 'D:\HyperVLab\Images\W2016_EVAL_CORE.vhdx' -Index 1 -Size 64GB -DiskLayout UEFI -Dynamic -SourcePath 'D:\HyperVLab\Media\14393.0.160715-1616.RS1_RELEASE_SERVER_EVAL_X64FRE_EN-US.ISO'
 
 #### 4. Create an unattend file
-Depending on your needs, you can create an unattend file by hand, use the Windows System Image Manager to create one, or download one an existing one from one of the 'Labs.Examples' repository.
+All the labs-repositories come with an unattend file. So if you're preparing for one of those, you don't need an unattend file. If you're preparing your own lab, download an existing unattend file from one of labs in the 'Labs.Examples' repository, like: https://github.com/CodeblackNL/Labs.Examples/blob/master/Demo.W2016/unattend.xml.
 
-TODO: add unattend-file(s) to repo; add links here.
+But depending on your needs, you can create an unattend file by hand, or use the Windows System Image Manager to create one.
 
 ## Create a simple environment
 TODO: describe how to get started with the environments from the 'Labs.Examples' repository.  
