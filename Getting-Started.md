@@ -23,7 +23,42 @@ Windows Server 2016 or 2012 R2 will both work. You can download an official vers
 *   Run the following command; where F:\ is the drive of the mounted iso, which you may need to change.
 
         dism /Get-imageinfo /imageFile:F:\sources\install.wim
-*   This will result in a list of images, with their names & indexes.
+*   This will result in a list of images, with their names & indexes. For the Windows Server 2016 Evaluation Edition, this will result in the following:
+
+        Deployment Image Servicing and Management tool
+        Version: 10.0.14393.0
+
+        Details for image : F:\sources\install.wim
+
+        Index : 1
+        Name : Windows Server 2016 Standard Evaluation
+        Description : This option (recommended) reduces management and servicing by installing only what is needed to run most server roles an
+        d applications. It does not include a GUI, but you can fully manage the server locally or remotely with Windows PowerShell or other to
+        ols. For more details see "Windows Server Installation Options."
+        Size : 8,840,650,521 bytes
+
+        Index : 2
+        Name : Windows Server 2016 Standard Evaluation (Desktop Experience)
+        Description : This option is useful when a GUI is required—for example, to provide backward compatibility for an application that cann
+        ot be run on a Server Core installation. All server roles and features are supported. For more details see "Windows Server Installatio
+        n Options."
+        Size : 14,858,983,050 bytes
+
+        Index : 3
+        Name : Windows Server 2016 Datacenter Evaluation
+        Description : This option (recommended) reduces management and servicing by installing only what is needed to run most server roles an
+        d applications. It does not include a GUI, but you can fully manage the server locally or remotely with Windows PowerShell or other to
+        ols. For more details see "Windows Server Installation Options."
+        Size : 8,905,611,811 bytes
+
+        Index : 4
+        Name : Windows Server 2016 Datacenter Evaluation (Desktop Experience)
+        Description : This option is useful when a GUI is required—for example, to provide backward compatibility for an application that cann
+        ot be run on a Server Core installation. All server roles and features are supported. For more details see "Windows Server        Installatio
+        n Options."
+        Size : 14,857,373,611 bytes
+
+        The operation completed successfully.
 *   Take note of the index(es) of the image(s) you want.
 *   Dismount the image
 
